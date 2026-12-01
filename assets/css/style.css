@@ -273,6 +273,13 @@ body { transition: opacity .15s ease; }
 /* dashed ring sits behind the photo, so it goes behind her hair rather than over it */
 .hero-pic::after { content: ""; position: absolute; width: 64%; aspect-ratio: 1; right: 9%; top: 50%; transform: translateY(-45%);
   border-radius: 50%; border: 2px dashed var(--ink); opacity: .25; }
+/* phone-only copy of the picture (shown beside Jessie & Isla below 560px) */
+.hero-pic-m { display: none; }
+.hero-pic-m img { display: block; position: relative; z-index: 1; width: 100%; height: auto; }
+.hero-pic-m::before { content: ""; position: absolute; width: 64%; aspect-ratio: 1; right: 13%; top: 50%; transform: translateY(-50%);
+  border-radius: 50%; background: var(--sky); }
+.hero-pic-m::after { content: ""; position: absolute; width: 64%; aspect-ratio: 1; right: 9%; top: 50%; transform: translateY(-45%);
+  border-radius: 50%; border: 2px dashed var(--ink); opacity: .25; }
 
 .hero-intro { position: relative; z-index: 1; display: grid; grid-template-columns: auto 1fr; gap: 24px 32px; align-items: center; margin-top: clamp(18px, 3.2vh, 36px); max-width: 900px; }
 .vsl-pill {
@@ -317,8 +324,14 @@ html[dir="rtl"] .vsl-pill .play svg { transform: scaleX(-1); margin-inline-start
 }
 @media (max-width: 560px) {
   .hero-side { display: none; }
-  .hero h1 { padding-top: 0; font-size: min(40px, 8.4vw); }
-  .hero-intro { margin-top: 22px; gap: 18px; }
+  /* heading as wide as the screen allows, still four lines ("and confidence" is the longest) */
+  .hero h1 { padding-top: 0; font-size: min(52px, 11.6vw); }
+  /* other languages have longer lines, so they keep the smaller size */
+  html:not([lang="en"]) .hero h1 { font-size: min(40px, 8.4vw); }
+  .hero-intro { margin-top: 22px; gap: 18px; grid-template-columns: auto 1fr; align-items: center; }
+  /* on phones the girl-with-tablet photo sits next to Jessie & Isla, with the text under both */
+  .hero-pic-m { display: block; grid-column: 2; grid-row: 1; justify-self: end; position: relative; width: min(100%, 190px); }
+  .hero-intro .lead { grid-column: 1 / -1; grid-row: 2; }
   .hero-intro .lead { font-size: 16.5px; }
   .hero-cta { margin-top: 20px; }
   .vsl-pill { width: 160px; height: 92px; }
