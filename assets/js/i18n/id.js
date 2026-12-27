@@ -71,6 +71,15 @@ LTR_I18N.register("id", {
   "risk.text": "Akademi kami gratis selama 30 hari, batalkan kapan saja.",
   "risk.cta": "Lihat isinya & cetak materi kami",
 
+  "samples.title": "Coba <em>contoh pelajaran</em>",
+  "samples.text": "Tonton pelajaran asli bersama anak Anda. Cetak lembar aktivitas, ambil pensil, lalu putar videonya.",
+  "samples.l1": "Bunyi “x”",
+  "samples.l2": "Bunyi “ee”",
+  "samples.sheet": "Cetak lembar aktivitas",
+  "samples.story": "Baca ceritanya",
+  "samples.play": "Putar video",
+  "samples.child": "Lihat seorang anak <em>menggunakan program ini</em>",
+
   "reviews.title": "Ulasan dari <em>orang tua sungguhan</em>",
   "reviews.more": "Lihat ulasan lainnya",
   "reviews.less": "Tampilkan lebih sedikit",

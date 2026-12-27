@@ -71,6 +71,15 @@ LTR_I18N.register("ko", {
   "risk.text": "30일 동안 무료이고, 언제든 해지할 수 있어요.",
   "risk.cta": "내용을 살펴보고 자료를 인쇄해 보세요",
 
+  "samples.title": "<em>샘플 수업</em> 보기",
+  "samples.text": "아이와 함께 실제 수업을 시청해 보세요. 활동지를 인쇄하고 연필을 준비한 뒤 재생을 누르세요.",
+  "samples.l1": "‘x’ 소리",
+  "samples.l2": "‘ee’ 소리",
+  "samples.sheet": "활동지 인쇄하기",
+  "samples.story": "이야기 읽기",
+  "samples.play": "동영상 재생",
+  "samples.child": "아이가 <em>프로그램으로 배우는 모습</em>",
+
   "reviews.title": "<em>실제 부모님들의</em> 후기",
   "reviews.more": "후기 더 보기",
   "reviews.less": "후기 접기",

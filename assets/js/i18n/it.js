@@ -71,6 +71,15 @@ LTR_I18N.register("it", {
   "risk.text": "La nostra Accademia è gratis per 30 giorni, disdici quando vuoi.",
   "risk.cta": "Scopri cosa c'è dentro e stampa i materiali",
 
+  "samples.title": "Prova una <em>lezione di esempio</em>",
+  "samples.text": "Guarda una vera lezione con tuo figlio. Stampa la scheda, prendi una matita e premi play.",
+  "samples.l1": "Il suono “x”",
+  "samples.l2": "Il suono “ee”",
+  "samples.sheet": "Stampa la scheda di attività",
+  "samples.story": "Leggi la storia",
+  "samples.play": "Riproduci il video",
+  "samples.child": "Ecco come si usa <em>il programma a casa</em>",
+
   "reviews.title": "Recensioni di <em>veri genitori</em>",
   "reviews.more": "Mostra altre recensioni",
   "reviews.less": "Mostra meno recensioni",

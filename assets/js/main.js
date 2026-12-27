@@ -236,6 +236,20 @@
     });
   }
 
+  /* ---------- Sample videos: big play button, and only one plays at a time ---------- */
+  var players = document.querySelectorAll(".player");
+  players.forEach(function (box) {
+    var v = box.querySelector("video"), b = box.querySelector(".player-btn");
+    b.hidden = false;
+    v.controls = false; // the big button stands in for the controls until the first play
+    b.addEventListener("click", function () { v.controls = true; v.play(); v.focus(); });
+    v.addEventListener("play", function () {
+      v.controls = true;
+      b.hidden = true;
+      players.forEach(function (o) { var w = o.querySelector("video"); if (w !== v) w.pause(); });
+    });
+  });
+
   /* ---------- Footer year ---------- */
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

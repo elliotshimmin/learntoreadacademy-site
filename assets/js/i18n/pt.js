@@ -71,6 +71,15 @@ LTR_I18N.register("pt", {
   "risk.text": "Nossa Academia é grátis por 30 dias. Cancele quando quiser.",
   "risk.cta": "Veja o que tem dentro e imprima os materiais",
 
+  "samples.title": "Experimente uma <em>aula de amostra</em>",
+  "samples.text": "Assista a uma aula real com seu filho. Imprima a folha de atividades, pegue um lápis e aperte o play.",
+  "samples.l1": "O som “x”",
+  "samples.l2": "O som “ee”",
+  "samples.sheet": "Imprimir a folha de atividades",
+  "samples.story": "Ler a história",
+  "samples.play": "Reproduzir o vídeo",
+  "samples.child": "Veja uma criança <em>usando o programa</em>",
+
   "reviews.title": "Avaliações de <em>pais de verdade</em>",
   "reviews.more": "Ver mais avaliações",
   "reviews.less": "Ver menos avaliações",

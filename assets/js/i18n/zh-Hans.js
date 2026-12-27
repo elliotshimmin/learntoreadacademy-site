@@ -71,6 +71,15 @@ LTR_I18N.register("zh-Hans", {
   "risk.text": "前 30 天免费，可随时取消。",
   "risk.cta": "看看里面有什么，并打印我们的教材",
 
+  "samples.title": "试看一节<em>示范课</em>",
+  "samples.text": "和孩子一起看一节真实的课程。打印练习纸，拿起铅笔，点击播放。",
+  "samples.l1": "“x” 的发音",
+  "samples.l2": "“ee” 的发音",
+  "samples.sheet": "打印练习纸",
+  "samples.story": "阅读故事",
+  "samples.play": "播放视频",
+  "samples.child": "看看孩子<em>如何使用本课程</em>",
+
   "reviews.title": "<em>真实家长</em>的评价",
   "reviews.more": "查看更多评价",
   "reviews.less": "收起评价",

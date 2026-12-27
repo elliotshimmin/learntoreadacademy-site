@@ -71,6 +71,15 @@ LTR_I18N.register("ja", {
   "risk.text": "30日間無料。いつでも解約できます。",
   "risk.cta": "中身を見て、教材を印刷する",
 
+  "samples.title": "<em>サンプルレッスン</em>を見る",
+  "samples.text": "お子さまと一緒に実際のレッスンをご覧ください。ワークシートを印刷し、鉛筆を用意して再生しましょう。",
+  "samples.l1": "「x」の音",
+  "samples.l2": "「ee」の音",
+  "samples.sheet": "ワークシートを印刷",
+  "samples.story": "お話を読む",
+  "samples.play": "動画を再生",
+  "samples.child": "お子さまが<em>実際に学ぶ様子</em>",
+
   "reviews.title": "<em>実際の保護者</em>のレビュー",
   "reviews.more": "もっと見る",
   "reviews.less": "閉じる",

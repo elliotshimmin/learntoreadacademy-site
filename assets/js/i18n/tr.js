@@ -71,6 +71,15 @@ LTR_I18N.register("tr", {
   "risk.text": "Akademimiz 30 gün ücretsiz, istediğiniz zaman iptal edin.",
   "risk.cta": "İçeriğe göz atın ve materyalleri yazdırın",
 
+  "samples.title": "Bir <em>örnek ders</em> deneyin",
+  "samples.text": "Çocuğunuzla gerçek bir ders izleyin. Etkinlik sayfasını yazdırın, bir kalem alın ve oynat tuşuna basın.",
+  "samples.l1": "“x” sesi",
+  "samples.l2": "“ee” sesi",
+  "samples.sheet": "Etkinlik sayfasını yazdır",
+  "samples.story": "Hikâyeyi oku",
+  "samples.play": "Videoyu oynat",
+  "samples.child": "Bir çocuğun <em>programı kullanışını izleyin</em>",
+
   "reviews.title": "<em>Gerçek ebeveynlerden</em> yorumlar",
   "reviews.more": "Daha fazla yorum",
   "reviews.less": "Daha az yorum",

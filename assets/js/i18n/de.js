@@ -71,6 +71,15 @@ LTR_I18N.register("de", {
   "risk.text": "Unsere Akademie ist 30 Tage kostenlos und jederzeit kündbar.",
   "risk.cta": "Inhalte ansehen & Materialien ausdrucken",
 
+  "samples.title": "Eine <em>Probelektion</em> ansehen",
+  "samples.text": "Schauen Sie mit Ihrem Kind eine echte Lektion an. Arbeitsblatt ausdrucken, Stift holen und auf Play drücken.",
+  "samples.l1": "Der Laut „x“",
+  "samples.l2": "Der Laut „ee“",
+  "samples.sheet": "Arbeitsblatt ausdrucken",
+  "samples.story": "Geschichte lesen",
+  "samples.play": "Video abspielen",
+  "samples.child": "So nutzt ein Kind <em>das Programm</em>",
+
   "reviews.title": "Bewertungen <em>echter Eltern</em>",
   "reviews.more": "Mehr Bewertungen",
   "reviews.less": "Weniger Bewertungen",

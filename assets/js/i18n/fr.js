@@ -71,6 +71,15 @@ LTR_I18N.register("fr", {
   "risk.text": "Notre Académie est gratuite pendant 30 jours, résiliable à tout moment.",
   "risk.cta": "Découvrez le contenu et imprimez nos supports",
 
+  "samples.title": "Essayez une <em>leçon gratuite</em>",
+  "samples.text": "Regardez une vraie leçon avec votre enfant. Imprimez la fiche d’activités, prenez un crayon et lancez la vidéo.",
+  "samples.l1": "Le son « x »",
+  "samples.l2": "Le son « ee »",
+  "samples.sheet": "Imprimer la fiche d’activités",
+  "samples.story": "Lire l’histoire",
+  "samples.play": "Lire la vidéo",
+  "samples.child": "Voyez un enfant <em>utiliser le programme</em>",
+
   "reviews.title": "Avis de <em>vrais parents</em>",
   "reviews.more": "Voir plus d'avis",
   "reviews.less": "Voir moins d'avis",

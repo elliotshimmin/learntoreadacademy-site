@@ -459,6 +459,43 @@ blockquote footer strong { font-weight: 600; margin-inline-end: 6px; }
   .stat { padding: 18px; }
 }
 
+/* ---------- Sample lessons ---------- */
+.samples-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(18px, 2.4vw, 28px); }
+.sample { border-radius: 36px; padding: clamp(16px, 2.2vw, 28px); min-width: 0; }
+.sample-1 { background: var(--sun); }
+.sample-2 { background: var(--sky); }
+.sample header { padding-inline: 6px; margin-bottom: 16px; }
+.sample .lvl { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.sample h3 { font-size: clamp(24px, 2.6vw, 32px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin-top: 2px; }
+.player { position: relative; border-radius: var(--radius-md); overflow: hidden; background: var(--ink); aspect-ratio: 16 / 9; }
+.player video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.player-btn {
+  position: absolute; bottom: 16px; left: 16px; width: 76px; height: 76px; padding: 0; border: 0; border-radius: 50%;
+  display: grid; place-items: center; background: #fff; color: var(--ink); cursor: pointer; box-shadow: var(--shadow); transition: transform .15s ease;
+}
+.player-btn[hidden] { display: none; }
+.player-btn:hover { transform: scale(1.06); }
+.player-btn:focus-visible { border-radius: 50%; }
+.player-btn svg { width: 36px; height: 36px; }
+.sample-extras { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.sample-extras a { display: flex; flex-direction: column; background: #fff; border-radius: var(--radius-md); overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s ease; }
+.sample-extras a:hover { transform: translateY(-2px); }
+.sample-extras .thumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1.5px solid var(--line); }
+.sample-extras img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.sample-extras .txt { padding: 14px 16px; font-size: 15.5px; font-weight: 500; line-height: 1.35; }
+.child-video { max-width: 860px; margin: clamp(48px, 7vw, 90px) auto 0; text-align: center; }
+.child-video h2 { font-size: clamp(34px, 4.4vw, 56px); margin-bottom: clamp(22px, 3vw, 34px); }
+.child-video .player { border-radius: 36px; }
+.cta-block.center { align-items: center; text-align: center; margin-top: clamp(28px, 4vw, 44px); }
+.cta-block.center .cta-note { padding-inline-start: 0; }
+@media (max-width: 860px) { .samples-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .sample, .child-video .player { border-radius: 28px; }
+  .player-btn { width: 64px; height: 64px; }
+  .child-video h2 em { display: block; }
+  .sample-extras .txt { padding: 12px; font-size: 14.5px; }
+}
+
 /* ---------- Big CTA banner ---------- */
 .banner {
   position: relative; overflow: hidden; background: var(--sky); border-radius: 44px;

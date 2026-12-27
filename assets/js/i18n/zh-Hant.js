@@ -71,6 +71,15 @@ LTR_I18N.register("zh-Hant", {
   "risk.text": "首 30 天免費，可隨時取消。",
   "risk.cta": "看看裡面有甚麼，並列印我們的教材",
 
+  "samples.title": "試看一堂<em>示範課</em>",
+  "samples.text": "和孩子一起看一堂真實的課程。列印練習紙，拿起鉛筆，點擊播放。",
+  "samples.l1": "「x」的發音",
+  "samples.l2": "「ee」的發音",
+  "samples.sheet": "列印練習紙",
+  "samples.story": "閱讀故事",
+  "samples.play": "播放影片",
+  "samples.child": "看看孩子<em>如何使用本課程</em>",
+
   "reviews.title": "<em>真實家長</em>的評價",
   "reviews.more": "查看更多評價",
   "reviews.less": "收起評價",

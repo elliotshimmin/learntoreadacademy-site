@@ -71,6 +71,15 @@ LTR_I18N.register("vi", {
   "risk.text": "Học viện miễn phí 30 ngày, hủy bất cứ lúc nào.",
   "risk.cta": "Xem bên trong có gì & in tài liệu",
 
+  "samples.title": "Xem thử <em>bài học mẫu</em>",
+  "samples.text": "Hãy xem một bài học thật cùng con. In phiếu bài tập, lấy bút chì và bấm phát video.",
+  "samples.l1": "Âm “x”",
+  "samples.l2": "Âm “ee”",
+  "samples.sheet": "In phiếu bài tập",
+  "samples.story": "Đọc truyện",
+  "samples.play": "Phát video",
+  "samples.child": "Xem một bé <em>đang học chương trình này</em>",
+
   "reviews.title": "Đánh giá từ <em>phụ huynh thật</em>",
   "reviews.more": "Xem thêm đánh giá",
   "reviews.less": "Thu gọn đánh giá",
