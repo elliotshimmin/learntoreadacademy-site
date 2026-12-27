@@ -88,7 +88,7 @@ LTR_I18N.register("ko", {
   "guarantee.seal": "시간에 대한 보답",
   "guarantee.title": "저의 <em>약속:</em>",
   "guarantee.text": "저는 아이를 소중하게 생각해요. 아이가 기대만큼 빠르게 발전하지 않는다면, 지불하신 금액을 전부 환불해 드리고, 시간에 대한 보답으로 $100를 드리며, 부모님께 $180 상당의 1시간 무료 전문가 코칭 통화를 드립니다. 저희 방법으로 이미 수천 명의 아이들이 읽기를 배웠기에 자신 있게 약속드려요.",
-  "guarantee.cta": "네! 우리 아이에게 성공의 도구를 주고 싶어요",
+  "guarantee.cta": "네! 우리 아이가 자신 있게 읽으면 좋겠어요",
 
   "faq.title": "자주 묻는 <em>질문</em>",
   "faq.sub": "언제든 연락 주세요. 새로운 질문이 있다면 <a href=\"mailto:info@seesaywrite.com\">info@seesaywrite.com</a>으로 이메일을 보내주세요",

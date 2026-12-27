@@ -88,7 +88,7 @@ LTR_I18N.register("id", {
   "guarantee.seal": "untuk waktu Anda",
   "guarantee.title": "<em>Jaminan saya:</em>",
   "guarantee.text": "Saya peduli pada anak Anda. Jika si kecil tidak berkembang secepat yang Anda harapkan, saya akan mengembalikan semua yang Anda bayar, memberi $100 untuk waktu Anda, dan menawarkan Anda (orang tua) sesi coaching gratis 1 jam dengan spesialis senilai $180. Kami yakin, karena metode kami sudah membantu ribuan anak membaca.",
-  "guarantee.cta": "Ya! Saya ingin memberi anak saya bekal untuk sukses",
+  "guarantee.cta": "Ya! Saya ingin anak saya membaca dengan percaya diri",
 
   "faq.title": "Pertanyaan yang <em>sering diajukan</em>",
   "faq.sub": "Kami senang mendengar dari Anda. Jika ada pertanyaan baru, kirim email ke <a href=\"mailto:info@seesaywrite.com\">info@seesaywrite.com</a>",

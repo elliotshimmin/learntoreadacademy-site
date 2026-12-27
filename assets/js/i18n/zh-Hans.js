@@ -88,7 +88,7 @@ LTR_I18N.register("zh-Hans", {
   "guarantee.seal": "感谢您的时间",
   "guarantee.title": "我的 <em>保证：</em>",
   "guarantee.text": "我关心您的孩子。如果孩子的进步没有达到您的预期，我会退还您支付的全部费用，另送 $100 感谢您的时间，并为您（家长）提供一次价值 $180 的 1 小时免费专家辅导通话。我们有信心，因为我们的方法已经帮助数千名孩子学会阅读。",
-  "guarantee.cta": "好！我要给孩子成功的工具",
+  "guarantee.cta": "好！我要让孩子自信地阅读",
 
   "faq.title": "常见 <em>问题</em>",
   "faq.sub": "我们很乐意听到您的声音。如有新问题，请发邮件至 <a href=\"mailto:info@seesaywrite.com\">info@seesaywrite.com</a>",

@@ -88,7 +88,7 @@ LTR_I18N.register("vi", {
   "guarantee.seal": "cho thời gian của bạn",
   "guarantee.title": "<em>Cam kết của tôi:</em>",
   "guarantee.text": "Tôi quan tâm đến con bạn. Nếu bé không tiến bộ nhanh như bạn mong đợi, tôi sẽ hoàn lại toàn bộ số tiền bạn đã trả, tặng bạn $100 cho thời gian của bạn, và tặng bạn (phụ huynh) một buổi gọi tư vấn miễn phí 1 giờ với chuyên gia, trị giá $180. Chúng tôi tự tin vì phương pháp của chúng tôi đã giúp hàng nghìn trẻ biết đọc.",
-  "guarantee.cta": "Có! Tôi muốn trao cho con công cụ để thành công",
+  "guarantee.cta": "Có! Tôi muốn con đọc thật tự tin",
 
   "faq.title": "Câu hỏi <em>thường gặp</em>",
   "faq.sub": "Chúng tôi luôn vui khi nghe từ bạn. Nếu có câu hỏi mới, hãy email <a href=\"mailto:info@seesaywrite.com\">info@seesaywrite.com</a>",

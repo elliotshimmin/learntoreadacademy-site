@@ -88,7 +88,7 @@ LTR_I18N.register("tr", {
   "guarantee.seal": "zamanınız için",
   "guarantee.title": "Benim <em>garantim:</em>",
   "guarantee.text": "Çocuğunuzu önemsiyorum. Çocuğunuz beklediğiniz hızda ilerlemezse, ödediğiniz her şeyi iade eder, zamanınız için 100 $ verir ve size (ebeveyne) 180 $ değerinde 1 saatlik ücretsiz uzman koçluk görüşmesi sunarım. Kendimize güveniyoruz, çünkü yöntemimiz binlerce çocuğun okumasına yardım etti.",
-  "guarantee.cta": "Evet! Çocuğuma başarı için gereken araçları vermek istiyorum",
+  "guarantee.cta": "Evet! Çocuğumun özgüvenle okumasını istiyorum",
 
   "faq.title": "Sık sorulan <em>sorular</em>",
   "faq.sub": "Sizden haber almayı seviyoruz. Yeni bir sorunuz varsa <a href=\"mailto:info@seesaywrite.com\">info@seesaywrite.com</a> adresine yazın",

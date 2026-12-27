@@ -88,7 +88,7 @@ LTR_I18N.register("fr", {
   "guarantee.seal": "pour votre temps",
   "guarantee.title": "Ma <em>garantie :</em>",
   "guarantee.text": "Votre enfant compte pour moi. S'il ne progresse pas aussi vite que vous l'espériez, je vous rembourse tout ce que vous avez payé, je vous donne 100 $ pour votre temps, et je vous offre (à vous, le parent) un appel de coaching gratuit d'1 heure avec une spécialiste, d'une valeur de 180 $. Nous sommes confiants, car notre méthode a déjà aidé des milliers d'enfants à lire.",
-  "guarantee.cta": "Oui ! Je donne à mon enfant les outils pour réussir",
+  "guarantee.cta": "Oui ! Je veux que mon enfant lise avec confiance",
 
   "faq.title": "Questions <em>fréquentes</em>",
   "faq.sub": "Nous aimons avoir de vos nouvelles. Pour une nouvelle question, écrivez à <a href=\"mailto:info@seesaywrite.com\">info@seesaywrite.com</a>",
